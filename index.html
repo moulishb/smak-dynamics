@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMAK Dynamics | Construction Machinery, Palladam</title>
+<meta name="description" content="Explore concrete finishing equipment, power trowels, spares and manufacturer service from SMAK Dynamics in Palladam, Tamil Nadu.">
+<link rel="stylesheet" href="style.css">
+<header>
+<a class="brand" href="#home"><i></i><span>SMAK<small>DYNAMICS</small></span></a>
+<nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#spares">Spares</a><a href="#service">Service & Support</a><a href="#contact">Contact</a></nav>
+<button class="yellow" onclick="quote()">Get a Quote <b>→</b></button>
+<button id="menu" aria-label="Toggle navigation">☰</button></header>
+<main id="home">
+<section id="hero">
+<div class="tag">Build. Support. Sustain.</div>
+<h1>Machines Built<br>to Outlast the<br><em>Job Site.</em></h1>
+<p>Concrete finishing and construction machinery, manufactured in Palladam since 2002. Backed by spares and service that keep your site moving.</p>
+<div class="actions"><a class="yellow" href="#products">Explore Machines <b>→</b></a><button class="outline" onclick="quote()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 17a10 10 0 1 1 4 4l-6 1z"/><path d="M8 7q-2 6 8 10l2-3-3-1-1 1-4-4 1-1-1-3z"/></svg> WhatsApp Enquiry</button></div>
+<div class="controls"><button aria-label="Previous machine" onclick="slide(-1)">←</button><button aria-label="Next machine" onclick="slide(1)">→</button><strong id="num">01</strong><progress value="1" max="5"></progress>05<a id="caption" href="#walk-behind">Walk-Behind Power Trowel →</a></div>
+</section>
+<section id="products"><div class="tag">Our Products</div><h2>Explore Our Machines</h2><div id="cards"></div></section>
+<section id="spares"><div class="tag">Spare parts</div><h2>Keep Your Machines Running</h2><p>Parts available around the clock with dispatch within 24 hours.</p><div id="parts"></div></section>
+<section id="service"><div class="tag">Service & Support</div><h2>Support From the Manufacturer</h2>
+<div class="grid"><article><h3>Operator training</h3>Learn how to set up, operate and maintain your equipment on site.</article><article><h3>Repairs & AMC</h3>Book a repair or arrange scheduled servicing through an annual maintenance contract.</article><article><h3>Quality & warranty</h3>Ask for model-specific inspection details, warranty coverage and exclusions before ordering.</article></div>
+<button class="yellow" onclick="quote('Service')">Request Service <b>→</b></button></section>
+<section id="about"><div class="tag">About SMAK Dynamics</div><h2>From Coimbatore to Palladam</h2><p>We started with a few tools in a small Coimbatore garage in 2002. Today we build concrete machinery in Palladam, Tamil Nadu. Straightforward designs and replaceable parts make repairs easier on site.</p><h3>Projects across South and Western India</h3><p>We support contractors and infrastructure firms across Tamil Nadu, Karnataka, Kerala, Andhra Pradesh, Telangana and Maharashtra.</p></section>
+<footer id="contact"><h2>Tell Us What You Need</h2><button class="yellow" onclick="quote()">Get a Quote <b>→</b></button><p>SMAK Dynamics · Palladam, Tamil Nadu, India</p></footer></main>
+<dialog id="detail"></dialog>
+<dialog id="contactForm"><button class="close" aria-label="Close" onclick="contactForm.close()">×</button><h2>Enquire with SMAK</h2>
+<form><input name="Name" placeholder="Name *" required><input name="Company" placeholder="Company"><input name="Phone" type="tel" required placeholder="Phone *"><input name="Email" type="email" placeholder="Email"><input name="Location" placeholder="City / State"><select name="Request"><option>Machine</option><option>Spares</option><option>Service</option><option>AMC</option></select><textarea name="Message" required placeholder="Your requirements *"></textarea>
+<small id="notice"></small><button class="yellow">Continue to WhatsApp →</button><button type="button" id="copy">Copy enquiry</button></form></dialog>
+<script src="site.js"></script></html>
